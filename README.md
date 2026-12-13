@@ -28,6 +28,8 @@ User-tested in game: ordinary storage-bin transport, bidirectional volatile filt
 - 不是隔气门。自动清扫器、管道、运输轨道及特殊/自定义搬运不保证覆盖。复杂地图的合法任务可能因核验预算延迟。Moono 的 path-probe-repair 优化可能自动关闭。建议备份存档。
 
 ## Installation / 安装
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855421824) · [GitHub Releases](https://github.com/madman2014/oni-material-access-control/releases)
+
 Subscribe on Steam Workshop, or extract the release ZIP's MaterialAccessControl folder into Documents/Klei/OxygenNotIncluded/mods/Local, then enable it in the Mods menu and restart. Do not enable two copies (including the earlier local diagnostic version) at once. The static ID is retained for continuity.
 Steam 订阅或将 ZIP 内的 MaterialAccessControl 文件夹解压到上述 Local 目录。不要同时启用旧测试版和工坊版。
 
